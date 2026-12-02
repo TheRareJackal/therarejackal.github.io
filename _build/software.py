@@ -5,7 +5,7 @@ SOFTWARE = [
         "description": "JStack gives each project its own group of browser cards. I can keep the docs open beside the page I’m building, then zoom out and find another project without losing my place.",
         "kind": "Browser workspace",
         "platform": "Windows 10/11",
-        "status": "Version 1.0.4 · Free",
+        "status": "Version 1.0.5 · Free",
         "url": "https://github.com/TheRareJackal/jstack-releases/releases/latest/download/JStack-Setup-x64.exe",
         "link_label": "Download for Windows",
         "notes_url": "https://github.com/TheRareJackal/jstack-releases/releases/latest",
