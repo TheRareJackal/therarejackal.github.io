@@ -10,6 +10,14 @@ SOFTWARE = [
         "link_label": "Download for Windows",
         "notes_url": "https://github.com/TheRareJackal/jstack-releases/releases/latest",
         "note": "134 MB installer. Run it to add JStack to your Start menu; it needs no administrator access, and updates install from inside the app. It isn’t code-signed yet, so if SmartScreen warns, choose More info, then Run anyway.",
+        "mac": {
+            "label": "Download for Mac",
+            "platform": "Apple Silicon",
+            "status": "Preview 1.0.7 · Free",
+            "url": "https://github.com/TheRareJackal/therarejackal.github.io/releases/download/jstack-macos-v1.0.7/JStack-1.0.7-macOS-arm64.dmg",
+            "notes_url": "https://github.com/TheRareJackal/therarejackal.github.io/releases/tag/jstack-macos-v1.0.7",
+            "note": "macOS 13 or later on Apple Silicon. This preview isn’t notarized by Apple, so macOS may prevent it from opening.",
+        },
         "icon": "assets/jstack.svg",
     },
 ]

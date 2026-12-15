@@ -133,11 +133,17 @@ def software_listing():
         if link:
             link += (f'<a class="btn btn-ghost" href="{e(app["notes_url"])}">Release notes</a>' if app.get("notes_url") else "") + "</div>"
             link += f'<p class="dlnote">{e(app["note"])}</p>' if app.get("note") else ""
+        availability = f'{e(app["platform"])}<br>{e(app["status"])}'
+        if mac := app.get("mac"):
+            link += f'<div class="btns"><a class="btn btn-primary" href="{e(mac["url"])}">{e(mac["label"])}</a>'
+            link += f'<a class="btn btn-ghost" href="{e(mac["notes_url"])}">Mac release notes</a></div>'
+            link += f'<p class="dlnote">{e(mac["note"])}</p>'
+            availability += f'<br><br>Mac · {e(mac["platform"])}<br>{e(mac["status"])}'
         rows.append(f"""<article class="software-entry">
           <img src="{e(app['icon'])}" width="100" height="100" alt="">
           <div><p class="kind">{e(app['kind'])}</p><h3>{e(app['name'])}</h3>
           <p>{e(app['description'])}</p>{link}</div>
-          <p class="availability">{e(app['platform'])}<br>{e(app['status'])}</p>
+          <p class="availability">{availability}</p>
         </article>""")
     return "\n".join(rows) or "<p>Software releases will appear here.</p>"
 
