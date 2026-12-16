@@ -5,10 +5,10 @@ SOFTWARE = [
         "description": "JStack gives each project its own group of browser cards. I can keep the docs open beside the page I’m building, then zoom out and find another project without losing my place.",
         "kind": "Browser workspace",
         "platform": "Windows 10/11",
-        "status": "Version 1.0.7 · Free",
-        "url": "https://github.com/TheRareJackal/jstack-releases/releases/latest/download/JStack-Setup-x64.exe",
+        "status": "Preview 1.0.8 · Free",
+        "url": "https://github.com/TheRareJackal/jstack-releases/releases/download/v1.0.8/JStack-Setup-x64.exe",
         "link_label": "Download for Windows",
-        "notes_url": "https://github.com/TheRareJackal/jstack-releases/releases/latest",
+        "notes_url": "https://github.com/TheRareJackal/jstack-releases/releases/tag/v1.0.8",
         "note": "135 MB installer. Run it to add JStack to your Start menu; it needs no administrator access, and updates install from inside the app. It isn’t code-signed yet, so if SmartScreen warns, choose More info, then Run anyway.",
         "mac": {
             "label": "Download for Mac",
