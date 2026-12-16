@@ -13,9 +13,9 @@ SOFTWARE = [
         "mac": {
             "label": "Download for Mac",
             "platform": "Apple Silicon",
-            "status": "Preview 1.0.7 · Free",
-            "url": "https://github.com/TheRareJackal/therarejackal.github.io/releases/download/jstack-macos-v1.0.7/JStack-1.0.7-macOS-arm64.dmg",
-            "notes_url": "https://github.com/TheRareJackal/therarejackal.github.io/releases/tag/jstack-macos-v1.0.7",
+            "status": "Preview 1.0.8 · Free",
+            "url": "https://github.com/TheRareJackal/therarejackal.github.io/releases/download/jstack-macos-v1.0.8/JStack-1.0.8-macOS-arm64.dmg",
+            "notes_url": "https://github.com/TheRareJackal/therarejackal.github.io/releases/tag/jstack-macos-v1.0.8",
             "note": "macOS 13 or later on Apple Silicon. This preview isn’t notarized by Apple, so macOS may prevent it from opening.",
         },
         "icon": "assets/jstack.svg",
